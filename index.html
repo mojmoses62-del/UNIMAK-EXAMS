@@ -1,0 +1,6 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UNIMAK Online Examination</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="brand">UNIMAK <span>ONLINE EXAMINATION PORTAL</span></div></header>
+<main><section class="hero"><p class="eyebrow">UNIVERSITY OF MAKENI</p><h1>Public Health<br><span>Examination Portal</span></h1><p>Department of Public Health · Module: Cell Biology</p></section>
+<section class="panel" id="login"><h2>Student / Admin Login</h2><label>Username<input id="username" placeholder="Enter username"></label><label>Password<input id="password" type="password" placeholder="Enter password"></label><button onclick="login()">Sign in</button><p class="hint">Demo admin: admin / Admin123! · Demo student: student1 / Student123!</p><p id="msg"></p></section>
+<section class="panel hidden" id="portal"><div class="row"><h2 id="welcome"></h2><button class="secondary" onclick="logout()">Log out</button></div><div id="admin"></div><div id="examlist"></div><div id="exam"></div><div id="result"></div></section></main><footer>UNIMAK · Public Health · Cell Biology</footer><script src="app.js"></script></body></html>
